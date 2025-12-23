@@ -1,0 +1,34 @@
+[
+  {
+    "timestamp": "2024-01-14T12:00:00+00:00",
+    "channel": "email",
+    "country": "US",
+    "revenue": 100.0,
+    "sessions": 10,
+    "purchases": 2
+  },
+  {
+    "timestamp": "2024-01-13T12:00:00+00:00",
+    "channel": "email",
+    "country": "US",
+    "revenue": 150.0,
+    "sessions": 15,
+    "purchases": 3
+  },
+  {
+    "timestamp": "2024-01-14T12:00:00+00:00",
+    "channel": "social",
+    "country": "UK",
+    "revenue": 200.0,
+    "sessions": 20,
+    "purchases": 4
+  },
+  {
+    "timestamp": "2024-01-12T12:00:00+00:00",
+    "channel": "social",
+    "country": "UK",
+    "revenue": 180.0,
+    "sessions": 18,
+    "purchases": 3
+  }
+]
